@@ -4,15 +4,11 @@
 
 ### AI & Machine Learning Engineer
 
-**Production AI Systems · Generative AI · Agentic AI · MLOps · AI Infrastructure**
-
-Designing scalable, reliable, and cost-efficient AI systems — from architecture to deployment.
+**Production AI Systems · RAG · Agentic AI · LLMOps & MLOps**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white)](https://emmanuellelo-github-io.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-lelo-61b343334/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:emmanuelmassawe200@gmail.com)
-[![Docker Hub](https://img.shields.io/badge/Docker_Hub-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/repositories/emmanuely2000)
-[![DagsHub](https://img.shields.io/badge/DagsHub-FF6347?style=flat-square&logo=git&logoColor=white)](https://dagshub.com/emmanuelmassawe200)
 
 </div>
 
@@ -20,34 +16,39 @@ Designing scalable, reliable, and cost-efficient AI systems — from architectur
 
 ## About Me
 
-I'm an **AI & Machine Learning Engineer** focused on building production-grade AI systems, not just models and prototypes.
+I'm an **AI & Machine Learning Engineer** focused on building production-grade AI systems — not just models and prototypes.
 
-I work across the full AI lifecycle: problem definition, system design, model development, deployment, evaluation, and monitoring. My engineering approach prioritizes architectural trade-offs, low-latency inference, security, reliability, and infrastructure cost efficiency.
+Based in **Dar es Salaam, Tanzania (UTC+3)**, with full overlap with EU working hours and good overlap with USA and LATAM teams.
+
+**Open to:** Remote AI Engineer, ML Engineer, and MLOps roles across EU, USA, and LATAM — full-time via EOR or B2B contract.
+
+I care about tracing, evals, and cost. I have built **5 systems end-to-end with tests and CI**, and I am a **LiteLLM Contributor**.
+
+## What I Build
+
+- **Multi-tenant RAG** — hybrid retrieval, cited answers, and tenant isolation with PostgreSQL RLS
+- **Agent systems** — human approval gates on high-risk writes
+- **Real-time ML inference** — low-latency serving with FastAPI
+- **MLOps** — DVC, MLflow, Prefect, model registry, and drift monitoring
+
+I chose hybrid retrieval over vector-only because vector-only kept missing exact policy terms. I also cut modeled AWS cost from **$127.56 to $4.69/month** using Infracost and CI cost gates.
 
 ## Featured Projects
 
-Selected independent engineering projects demonstrating end-to-end AI and ML system development.
-
-| Project | Engineering focus |
+| Project | Engineering Focus |
 | :--- | :--- |
-| **Enterprise RAG System** | Document ingestion, semantic retrieval, reranking, grounded generation, and evaluation. |
-| **Enterprise Hybrid Agentic RAG & GraphRAG** | Hybrid retrieval, knowledge graphs, and agent-driven reasoning. |
-| **Multi-Agent AI Platform** | Agent orchestration, tool integration, memory, guardrails, and workflow automation. |
-| **Real-Time Fraud Detection** | Kafka, Feast, Redis, XGBoost, ONNX Runtime, streaming inference, and monitoring. |
-| **Bank Customer Churn MLOps** | Reproducible training, model registry, CI/CD, model serving, and monitoring. |
+| [Enterprise RAG Platform](https://github.com/emmanuelmassawe/Enterprises-Rag-Platform) | Multi-tenant RAG, hybrid retrieval, PostgreSQL/pgvector with tenant RLS, cited answers, LLMOps |
+| [Real-Time Fraud Detection](https://github.com/emmanuelmassawe/credit-card-fraud-detection) | Kafka, Feast + Redis online features, XGBoost → ONNX Runtime, FastAPI, Prometheus/Grafana |
+| [Bank Churn MLOps](https://github.com/emmanuelmassawe/bank_churn_mlops) | Reproducible training, model registry, CI/CD, model serving, and monitoring |
+| [Multi-Agent E-commerce Platform](https://github.com/emmanuelmassawe/Multi-agent-e-commerce-platform) | Agent orchestration, tool integration, memory, guardrails, and human approval gates |
 
-### Selected benchmark results
+### Selected Results
 
-| System | Reported results |
+| System | Results |
 | :--- | :--- |
-| Real-Time Fraud Detection | 0.051 ms p50 single-event inference; 5–34 ms REST p99 across benchmark loads of 150–817 RPS; 49 automated tests; 84% test coverage. |
-| Bank Customer Churn | 84% accuracy; 63.1% weighted F1-score. |
-
-## Engineering Approach
-
-- **Architecture-first:** HLD, LLD, system requirements, and documented technical trade-offs.
-- **Performance & cost:** inference optimization, reproducible benchmarks, and infrastructure efficiency.
-- **Production reliability:** automated testing, CI/CD, observability, security, and fault tolerance.
+| Real-Time Fraud Detection | 0.051 ms p50 single-event inference (model call only); 5–34 ms REST p99; 49 automated tests; 84% test coverage |
+| Bank Customer Churn | 84% accuracy; 63.1% weighted F1-score |
+| Cloud Cost | Modeled AWS cost reduced from $127.56 to $4.69/month with Infracost CI gates |
 
 ## Technical Stack
 
@@ -56,9 +57,8 @@ Selected independent engineering projects demonstrating end-to-end AI and ML sys
 | Programming & Data | Python, SQL, Pandas, PySpark |
 | AI & Machine Learning | PyTorch, TensorFlow, Scikit-learn, XGBoost, LightGBM, Hugging Face |
 | Generative & Agentic AI | LLMs, RAG, GraphRAG, LangChain, LangGraph, Qdrant, LoRA, QLoRA |
-| MLOps & Model Serving | MLflow, DVC, Prefect, ONNX Runtime, FastAPI |
-| Distributed Systems | Apache Kafka, Redis, Feast |
-| Cloud & Infrastructure | AWS, Docker, Kubernetes, Terraform, GitHub Actions |
+| MLOps & Serving | MLflow, DVC, Prefect, ONNX Runtime, FastAPI |
+| Distributed & Cloud | Apache Kafka, Redis, Feast, AWS, Docker, Kubernetes, Terraform, GitHub Actions |
 | Observability | Prometheus, Grafana, Evidently |
 
 ## Education
@@ -68,10 +68,7 @@ Eastern Africa Statistical Training Centre (EASTC), Tanzania
 
 ## Let's Connect
 
-Open to international remote opportunities and collaborations in **AI Engineering, Machine Learning Engineering, Generative AI, MLOps, and AI Infrastructure**.
+Open to remote opportunities in **AI Engineering, Machine Learning Engineering, and MLOps**.
 
-<div align="center">
-
-**Building AI systems that solve real-world problems.**
-
-</div>
+Portfolio: https://emmanuellelo-github-io.vercel.app  
+LinkedIn: https://www.linkedin.com/in/emmanuel-lelo-61b343334/
